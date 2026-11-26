@@ -82,8 +82,8 @@ Bypass any warning boxes, double-click the file, and allow it to run.
 
 On kali/parrot give the command exploit
 ## OUTPUT:
-![Alt text](<../Screenshot at 2026-11-26 10-59-16.png>)
 
+![Alt text](<../Screenshot at 2026-11-26 10-59-16.png>)
 
 To see a list of processes, at the meterpreter > prompt, execute this command:
 ps  ⇒ can see the fun.exe process running with pid 1156
@@ -98,14 +98,14 @@ At the meterpreter > prompt, execute this command:
 
 migrate -N explorer.exe
 ## OUTPUT:
-![Alt text](<../Screenshot at 2026-11-26 11-02-41.png>)
+![Alt text](<../Screenshot at 2026-11-26 11-01-30.png>)
 
 at meterpreter > prompt, execute this command:
 netstat
 A list of network connections appears, including one to a remote port of 4444, as highlighted in the image below.
 Notice the "PID/Program name" value for this connection, which is redacted 
 ## OUTPUT:
-![Alt text](<../Screenshot at 2026-11-26 11-01-30.png>)
+![Alt text](<../Screenshot at 2026-11-26 11-02-41.png>)
 
 
 Post Exploitation
@@ -124,5 +124,3 @@ keyscan_dump	Shows the keystrokes captured so far
 The Metasploit framework is  used to compromise windows and is examined successfully.
 
 
-## RESULT:
-The Metasploit framework is  used to compromise windows and is examined successfully.
